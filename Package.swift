@@ -18,7 +18,7 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "EyesXCUI",
-                      url: "https://sdksstorage.blob.core.windows.net/mobile/ios/eyesxcui/10.7.0/EyesXCUI.zip",
-                      checksum: "e040572b0c6ffc78dee48f31c752f33cbc7c899b21f46ebd1ea1f0d89cacbaff"),
+                      url: "https://sdksstorage.blob.core.windows.net/mobile/ios/eyesxcui/10.7.1/EyesXCUI.zip",
+                      checksum: "592e2e0516e75f8d7b9c98ba6e6ec16ae1f918c4958c38424f08214b8d48ec88"),
     ]
 )
